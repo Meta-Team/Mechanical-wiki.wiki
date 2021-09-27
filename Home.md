@@ -41,12 +41,12 @@ GitHub Wiki Markdown 的一些注意事项：
 右侧导航 =>
 
 ## 以涉及兵种/加工设备分类
-* Standard步兵：[[Standard步兵机器人简介]]
-* Hero英雄：[[Hero英雄机器人简介]]
-* Engineer工程：[[Engineer工程机器人简介]]
-* Sentry哨兵：[[Sentry哨兵机器人简介]]
-* Aerial空中：[[Aerial空中机器人简介]]
+* Standard步兵：[[Standard步兵机器人]]
+* Hero英雄：[[Hero英雄机器人]]
+* Engineer工程：[[Engineer工程机器人]]
+* Sentry哨兵：[[Sentry哨兵机器人]]
+* Aerial空中：[[Aerial空中机器人]]
 * PCB设计：[[PCB设计简介]]
 * 3D打印机：[[3D打印机简介]]
-* 3D打印材料：[[3D打印材料简介]]
+* 3D打印材料：[[3D打印耗材简介]]
 * CNC加工：[[CNC加工简介]]
