@@ -40,13 +40,15 @@ GitHub Wiki Markdown 的一些注意事项：
 ## 以文档内容分类
 右侧导航 =>
 
-## 以涉及兵种/加工设备分类
-* Standard步兵：[[Standard步兵机器人]]
-* Hero英雄：[[Hero英雄机器人]]
-* Engineer工程：[[Engineer工程机器人]]
-* Sentry哨兵：[[Sentry哨兵机器人]]
-* Aerial空中：[[Aerial空中机器人]]
-* PCB设计：[[PCB设计简介]]
+## 以涉及模块、设备分类
+* 17mm 供弹系统：[[Standard步兵机器人]]、[[Sentry哨兵机器人]]
+* 42mm 供弹系统：[[Hero英雄机器人]]
+* 17mm 发射机构：[[Standard步兵机器人]]、[[Sentry哨兵机器人]]
+* 42mm 发射机构：[[Hero英雄机器人]]
+* 400*400mm 底盘：[[Standard步兵机器人]]
+* 500*500mm 底盘：[[Hero英雄机器人]]
+* 无人机动力系统：[[Aerial空中机器人]]
+* PCB设计：[[PCB设计简介]]、[[Standard步兵机器人]]、[[Hero英雄机器人]]
 * 3D打印机：[[3D打印机简介]]
 * 3D打印材料：[[3D打印耗材简介]]
 * CNC加工：[[CNC加工简介]]
