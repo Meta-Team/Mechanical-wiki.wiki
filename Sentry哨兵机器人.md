@@ -2,7 +2,7 @@
 
 此版本哨兵图纸于中期形态视频前一天内完成，问题诸多，仅供参考。
 
-一天画图视频[b站视频](https://www.bilibili.com/video/BV1LZ4y1K7T9/)
+[一天画图视频b站链接](https://www.bilibili.com/video/BV1LZ4y1K7T9/)
 
 V2哨兵设计思路：
 
