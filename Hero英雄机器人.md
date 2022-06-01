@@ -14,7 +14,11 @@ V3英雄设计思路：
 
 ## 500*500mm 低重心纵臂悬挂底盘
 
-（底盘设计简介）
+地盘和云台碳板进行了诸多拓扑优化，请放心食用。
+
+![Topology history 1](src/hero_1.png)
+
+![Topology history 2](src/hero_2.png)
 
 ## 42mm 供弹管路
 
