@@ -1,4 +1,4 @@
-目前英雄版本为V3.0。英雄文件链接：[mega英雄文件夹](https://mega.nz/folder/NbQFHQqb#_bdHhIfutL-WwHYq96KwpA)
+目前英雄版本为V3.3。英雄文件链接：[mega英雄文件夹](https://mega.nz/folder/NbQFHQqb#_bdHhIfutL-WwHYq96KwpA)
 
 V3英雄设计思路：
 * 实现小陀螺功能。
